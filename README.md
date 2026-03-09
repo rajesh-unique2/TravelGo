@@ -199,6 +199,14 @@ Background:   Linear gradient (0a0e27 → 1a1f4b → 0f0c29)
    python app.py
    ```
 
+### Quick Run Command (Windows PowerShell)
+
+Use this single command from the project root to activate the virtual environment and start TravelGo:
+
+```powershell
+& .\.venv\Scripts\Activate.ps1; python .\app.py
+```
+
 6. **Access the application**
    - Open browser and go to `http://localhost:5000`
 
